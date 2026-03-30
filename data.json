@@ -1,0 +1,809 @@
+{
+  "anthropic": {
+    "name": "Anthropic",
+    "glassdoor": 4.4,
+    "wlbScore": 3.7,
+    "size": "Mid (~1,500)",
+    "values": [
+      "ethical-ai",
+      "learning",
+      "equity",
+      "social-impact",
+      "eng-driven",
+      "flat"
+    ],
+    "openRoles": 447,
+    "careersUrl": "https://www.anthropic.com/careers",
+    "profileUrl": "https://jobsbyculture.com/companies/anthropic"
+  },
+  "huggingface": {
+    "name": "Hugging Face",
+    "glassdoor": 3.8,
+    "wlbScore": 4.1,
+    "size": "Small (~400)",
+    "values": [
+      "open-source",
+      "flat",
+      "remote",
+      "flex-hours",
+      "transparent",
+      "many-hats",
+      "async"
+    ],
+    "openRoles": 11,
+    "careersUrl": "https://apply.workable.com/huggingface/",
+    "profileUrl": "https://jobsbyculture.com/companies/huggingface"
+  },
+  "databricks": {
+    "name": "Databricks",
+    "glassdoor": 4.1,
+    "wlbScore": 3.9,
+    "size": "Large (~7,000)",
+    "values": [
+      "eng-driven",
+      "learning",
+      "equity",
+      "diverse",
+      "product-impact"
+    ],
+    "openRoles": 839,
+    "careersUrl": "https://www.databricks.com/company/careers",
+    "profileUrl": "https://jobsbyculture.com/companies/databricks"
+  },
+  "cohere": {
+    "name": "Cohere",
+    "glassdoor": 2.9,
+    "wlbScore": 3.5,
+    "size": "Small (~500)",
+    "values": [
+      "learning",
+      "eng-driven",
+      "many-hats"
+    ],
+    "openRoles": 125,
+    "careersUrl": "https://cohere.com/careers",
+    "profileUrl": "https://jobsbyculture.com/companies/cohere"
+  },
+  "mistral": {
+    "name": "Mistral AI",
+    "glassdoor": 4,
+    "wlbScore": 3.6,
+    "size": "Small (~100)",
+    "values": [
+      "ship-fast",
+      "eng-driven",
+      "flat",
+      "many-hats",
+      "open-source"
+    ],
+    "openRoles": 143,
+    "careersUrl": "https://mistral.ai/careers",
+    "profileUrl": "https://jobsbyculture.com/companies/mistral"
+  },
+  "hubspot": {
+    "name": "HubSpot",
+    "glassdoor": 4.3,
+    "wlbScore": 4.1,
+    "size": "Large (~8,000)",
+    "values": [
+      "diverse",
+      "learning",
+      "wlb",
+      "transparent",
+      "flex-hours",
+      "psych-safety"
+    ],
+    "openRoles": 274,
+    "careersUrl": "https://www.hubspot.com/careers",
+    "profileUrl": "https://jobsbyculture.com/companies/hubspot"
+  },
+  "vercel": {
+    "name": "Vercel",
+    "glassdoor": 3.9,
+    "wlbScore": 3.4,
+    "size": "Mid (~600)",
+    "values": [
+      "ship-fast",
+      "eng-driven",
+      "remote",
+      "product-impact",
+      "open-source"
+    ],
+    "openRoles": 78,
+    "careersUrl": "https://vercel.com/careers",
+    "profileUrl": "https://jobsbyculture.com/companies/vercel"
+  },
+  "stripe": {
+    "name": "Stripe",
+    "glassdoor": 4,
+    "wlbScore": 3.6,
+    "size": "Large (~8,000)",
+    "values": [
+      "eng-driven",
+      "learning",
+      "equity",
+      "product-impact",
+      "transparent"
+    ],
+    "openRoles": 509,
+    "careersUrl": "https://stripe.com/jobs",
+    "profileUrl": "https://jobsbyculture.com/companies/stripe"
+  },
+  "perplexity": {
+    "name": "Perplexity AI",
+    "glassdoor": 4.7,
+    "wlbScore": 3.3,
+    "size": "Mid (~500)",
+    "values": [
+      "ship-fast",
+      "eng-driven",
+      "product-impact",
+      "equity",
+      "learning"
+    ],
+    "openRoles": 78,
+    "careersUrl": "https://www.perplexity.ai/hub/careers",
+    "profileUrl": "https://jobsbyculture.com/companies/perplexity"
+  },
+  "together": {
+    "name": "Together AI",
+    "glassdoor": 4.1,
+    "wlbScore": 3.8,
+    "size": "Small (~150)",
+    "values": [
+      "open-source",
+      "eng-driven",
+      "learning",
+      "flat",
+      "many-hats"
+    ],
+    "openRoles": 46,
+    "careersUrl": "https://www.together.ai/about",
+    "profileUrl": "https://jobsbyculture.com/companies/together"
+  },
+  "cursor": {
+    "name": "Cursor (Anysphere)",
+    "glassdoor": 4,
+    "wlbScore": 3.5,
+    "size": "Small (~50)",
+    "values": [
+      "ship-fast",
+      "eng-driven",
+      "product-impact",
+      "flat",
+      "many-hats"
+    ],
+    "openRoles": 63,
+    "careersUrl": "https://anysphere.inc",
+    "profileUrl": "https://jobsbyculture.com/companies/cursor"
+  },
+  "linear": {
+    "name": "Linear",
+    "glassdoor": 4.6,
+    "wlbScore": 4.4,
+    "size": "Small (~80)",
+    "values": [
+      "deep-work",
+      "remote",
+      "async",
+      "eng-driven",
+      "product-impact",
+      "wlb"
+    ],
+    "openRoles": 19,
+    "careersUrl": "https://linear.app/careers",
+    "profileUrl": "https://jobsbyculture.com/companies/linear"
+  },
+  "scale": {
+    "name": "Scale AI",
+    "glassdoor": 3.5,
+    "wlbScore": 2.7,
+    "size": "Large (~1,200)",
+    "values": [
+      "eng-driven",
+      "product-impact",
+      "learning",
+      "ship-fast"
+    ],
+    "openRoles": 174,
+    "careersUrl": "https://scale.com/careers",
+    "profileUrl": "https://jobsbyculture.com/companies/scale"
+  },
+  "coreweave": {
+    "name": "CoreWeave",
+    "glassdoor": 3.6,
+    "wlbScore": 3.2,
+    "size": "Large (~1,800)",
+    "values": [
+      "eng-driven",
+      "ship-fast",
+      "equity",
+      "many-hats"
+    ],
+    "openRoles": 266,
+    "careersUrl": "https://coreweave.com/careers",
+    "profileUrl": "https://jobsbyculture.com/companies/coreweave"
+  },
+  "runway": {
+    "name": "Runway",
+    "glassdoor": 4.5,
+    "wlbScore": 4,
+    "size": "Mid (~420)",
+    "values": [
+      "eng-driven",
+      "product-impact",
+      "remote",
+      "learning",
+      "ship-fast"
+    ],
+    "openRoles": 35,
+    "careersUrl": "https://runwayml.com/careers",
+    "profileUrl": "https://jobsbyculture.com/companies/runway"
+  },
+  "vast": {
+    "name": "Vast AI",
+    "glassdoor": 5,
+    "wlbScore": 4.5,
+    "size": "Small (~30)",
+    "values": [
+      "eng-driven",
+      "ship-fast",
+      "flat",
+      "many-hats",
+      "equity"
+    ],
+    "openRoles": 10,
+    "careersUrl": "https://vast.ai/careers",
+    "profileUrl": "https://jobsbyculture.com/companies/vast"
+  },
+  "apollo": {
+    "name": "Apollo.io",
+    "glassdoor": 4,
+    "wlbScore": 3.6,
+    "size": "Large (~800)",
+    "values": [
+      "ship-fast",
+      "eng-driven",
+      "remote",
+      "product-impact",
+      "learning"
+    ],
+    "openRoles": 49,
+    "careersUrl": "https://www.apollo.io/careers",
+    "profileUrl": "https://jobsbyculture.com/companies/apollo"
+  },
+  "airbnb": {
+    "name": "Airbnb",
+    "glassdoor": 4.1,
+    "wlbScore": 4,
+    "size": "Large (~7,300)",
+    "values": [
+      "remote",
+      "wlb",
+      "diverse",
+      "open-source",
+      "equity"
+    ],
+    "openRoles": 256,
+    "careersUrl": "https://careers.airbnb.com/",
+    "profileUrl": "https://jobsbyculture.com/companies/airbnb"
+  },
+  "figma": {
+    "name": "Figma",
+    "glassdoor": 3.7,
+    "wlbScore": 3.1,
+    "size": "Large (~2,800)",
+    "values": [
+      "eng-driven",
+      "ship-fast",
+      "learning",
+      "product-impact",
+      "deep-work"
+    ],
+    "openRoles": 152,
+    "careersUrl": "https://www.figma.com/careers",
+    "profileUrl": "https://jobsbyculture.com/companies/figma"
+  },
+  "elevenlabs": {
+    "name": "ElevenLabs",
+    "glassdoor": 4.2,
+    "wlbScore": 3.6,
+    "size": "Mid (~600)",
+    "values": [
+      "ship-fast",
+      "remote",
+      "eng-driven",
+      "product-impact",
+      "learning",
+      "ethical-ai"
+    ],
+    "openRoles": 94,
+    "careersUrl": "https://jobs.ashbyhq.com/elevenlabs",
+    "profileUrl": "https://jobsbyculture.com/companies/elevenlabs"
+  },
+  "pinecone": {
+    "name": "Pinecone",
+    "glassdoor": 4.2,
+    "wlbScore": 4.3,
+    "size": "Small (~130)",
+    "values": [
+      "remote",
+      "flex-hours",
+      "diverse",
+      "learning",
+      "product-impact",
+      "eng-driven"
+    ],
+    "openRoles": 9,
+    "careersUrl": "https://www.pinecone.io/careers",
+    "profileUrl": "https://jobsbyculture.com/companies/pinecone"
+  },
+  "modal": {
+    "name": "Modal",
+    "glassdoor": 4,
+    "wlbScore": 3.8,
+    "size": "Small (~110)",
+    "values": [
+      "eng-driven",
+      "ship-fast",
+      "deep-work",
+      "open-source",
+      "product-impact",
+      "many-hats"
+    ],
+    "openRoles": 27,
+    "careersUrl": "https://modal.com/careers",
+    "profileUrl": "https://jobsbyculture.com/companies/modal"
+  },
+  "ramp": {
+    "name": "Ramp",
+    "glassdoor": 4.2,
+    "wlbScore": 3.5,
+    "size": "Large (~1,000+)",
+    "values": [
+      "ship-fast",
+      "product-impact",
+      "eng-driven",
+      "transparent",
+      "equity",
+      "learning"
+    ],
+    "openRoles": 135,
+    "careersUrl": "https://ramp.com/careers",
+    "profileUrl": "https://jobsbyculture.com/companies/ramp"
+  },
+  "weaviate": {
+    "name": "Weaviate",
+    "glassdoor": 4.3,
+    "wlbScore": 4.2,
+    "size": "Small (~110)",
+    "values": [
+      "remote",
+      "async",
+      "flat",
+      "open-source",
+      "wlb",
+      "diverse",
+      "psych-safety"
+    ],
+    "openRoles": 5,
+    "careersUrl": "https://weaviate.io/company/careers",
+    "profileUrl": "https://jobsbyculture.com/companies/weaviate"
+  },
+  "openai": {
+    "name": "OpenAI",
+    "glassdoor": 4.5,
+    "wlbScore": 3.6,
+    "size": "Large (~3,500)",
+    "values": [
+      "eng-driven",
+      "ship-fast",
+      "learning",
+      "ethical-ai",
+      "product-impact",
+      "equity"
+    ],
+    "openRoles": 660,
+    "careersUrl": "https://openai.com/careers",
+    "profileUrl": "https://jobsbyculture.com/companies/openai"
+  },
+  "deepmind": {
+    "name": "Google DeepMind",
+    "glassdoor": 4.2,
+    "wlbScore": 4,
+    "size": "Large (~7,000)",
+    "values": [
+      "deep-work",
+      "learning",
+      "eng-driven",
+      "diverse",
+      "ethical-ai",
+      "equity",
+      "flex-hours"
+    ],
+    "openRoles": 88,
+    "careersUrl": "https://deepmind.google/careers/",
+    "profileUrl": "https://jobsbyculture.com/companies/deepmind"
+  },
+  "notion": {
+    "name": "Notion",
+    "glassdoor": 4.4,
+    "wlbScore": 4.2,
+    "size": "Mid (~800)",
+    "values": [
+      "product-impact",
+      "eng-driven",
+      "learning",
+      "transparent",
+      "diverse",
+      "equity"
+    ],
+    "openRoles": 158,
+    "careersUrl": "https://notion.so/careers",
+    "profileUrl": "https://jobsbyculture.com/companies/notion"
+  },
+  "langchain": {
+    "name": "LangChain",
+    "glassdoor": 4.6,
+    "wlbScore": 4,
+    "size": "Small (~230)",
+    "values": [
+      "open-source",
+      "eng-driven",
+      "ship-fast",
+      "remote",
+      "many-hats",
+      "product-impact",
+      "flat"
+    ],
+    "openRoles": 95,
+    "careersUrl": "https://www.langchain.com/careers",
+    "profileUrl": "https://jobsbyculture.com/companies/langchain"
+  },
+  "replit": {
+    "name": "Replit",
+    "glassdoor": 4,
+    "wlbScore": 3.9,
+    "size": "Small (~200)",
+    "values": [
+      "ship-fast",
+      "remote",
+      "many-hats",
+      "product-impact",
+      "eng-driven",
+      "open-source",
+      "social-impact"
+    ],
+    "openRoles": 76,
+    "careersUrl": "https://replit.com/careers",
+    "profileUrl": "https://jobsbyculture.com/companies/replit"
+  },
+  "posthog": {
+    "name": "PostHog",
+    "glassdoor": 4.3,
+    "wlbScore": 4.5,
+    "size": "Small (~170)",
+    "values": [
+      "open-source",
+      "transparent",
+      "async",
+      "remote",
+      "flat",
+      "many-hats"
+    ],
+    "openRoles": 15,
+    "careersUrl": "https://posthog.com/careers",
+    "profileUrl": "https://jobsbyculture.com/companies/posthog"
+  },
+  "supabase": {
+    "name": "Supabase",
+    "glassdoor": 4.8,
+    "wlbScore": 3,
+    "size": "Small (~250)",
+    "values": [
+      "open-source",
+      "remote",
+      "eng-driven",
+      "ship-fast",
+      "flat",
+      "async"
+    ],
+    "openRoles": 37,
+    "careersUrl": "https://supabase.com/careers",
+    "profileUrl": "https://jobsbyculture.com/companies/supabase"
+  },
+  "tailscale": {
+    "name": "Tailscale",
+    "glassdoor": 4.4,
+    "wlbScore": 4.5,
+    "size": "Small (~290)",
+    "values": [
+      "remote",
+      "wlb",
+      "equity",
+      "eng-driven",
+      "diverse",
+      "transparent"
+    ],
+    "openRoles": 44,
+    "careersUrl": "https://tailscale.com/careers",
+    "profileUrl": "https://jobsbyculture.com/companies/tailscale"
+  },
+  "suno": {
+    "name": "Suno",
+    "glassdoor": 4.2,
+    "wlbScore": 3.8,
+    "size": "Small (~200)",
+    "values": [
+      "ship-fast",
+      "eng-driven",
+      "product-impact",
+      "many-hats",
+      "learning"
+    ],
+    "openRoles": 40,
+    "careersUrl": "https://suno.com/careers",
+    "profileUrl": "https://jobsbyculture.com/companies/suno"
+  },
+  "pylon": {
+    "name": "Pylon",
+    "glassdoor": 3,
+    "wlbScore": 4,
+    "size": "Small (~70)",
+    "values": [
+      "ship-fast",
+      "eng-driven",
+      "flat",
+      "many-hats",
+      "product-impact"
+    ],
+    "openRoles": 30,
+    "careersUrl": "https://usepylon.com/careers",
+    "profileUrl": "https://jobsbyculture.com/companies/pylon"
+  },
+  "incidentio": {
+    "name": "incident.io",
+    "glassdoor": 4.5,
+    "wlbScore": 4.1,
+    "size": "Small (~140)",
+    "values": [
+      "transparent",
+      "psych-safety",
+      "ship-fast",
+      "learning",
+      "eng-driven",
+      "flat"
+    ],
+    "openRoles": 27,
+    "careersUrl": "https://incident.io/careers",
+    "profileUrl": "https://jobsbyculture.com/companies/incidentio"
+  },
+  "grafanalabs": {
+    "name": "Grafana Labs",
+    "glassdoor": 4.1,
+    "wlbScore": 4.3,
+    "size": "Large (~1,700)",
+    "values": [
+      "remote",
+      "open-source",
+      "eng-driven",
+      "transparent",
+      "wlb",
+      "learning"
+    ],
+    "openRoles": 129,
+    "careersUrl": "https://grafana.com/about/careers",
+    "profileUrl": "https://jobsbyculture.com/companies/grafanalabs"
+  },
+  "plaid": {
+    "name": "Plaid",
+    "glassdoor": 4.6,
+    "wlbScore": 4.2,
+    "size": "Mid (~800)",
+    "values": [
+      "eng-driven",
+      "transparent",
+      "learning",
+      "product-impact",
+      "psych-safety",
+      "diverse"
+    ],
+    "openRoles": 100,
+    "careersUrl": "https://plaid.com/careers",
+    "profileUrl": "https://jobsbyculture.com/companies/plaid"
+  },
+  "mercury": {
+    "name": "Mercury",
+    "glassdoor": 4.3,
+    "wlbScore": 3.8,
+    "size": "Large (~1,300)",
+    "values": [
+      "product-impact",
+      "eng-driven",
+      "ship-fast",
+      "learning",
+      "equity",
+      "many-hats"
+    ],
+    "openRoles": 53,
+    "careersUrl": "https://mercury.com/jobs",
+    "profileUrl": "https://jobsbyculture.com/companies/mercury"
+  },
+  "airtable": {
+    "name": "Airtable",
+    "glassdoor": 4.1,
+    "wlbScore": 4,
+    "size": "Mid (~900)",
+    "values": [
+      "product-impact",
+      "eng-driven",
+      "learning",
+      "diverse",
+      "flat",
+      "remote"
+    ],
+    "openRoles": 55,
+    "careersUrl": "https://airtable.com/careers",
+    "profileUrl": "https://jobsbyculture.com/companies/airtable"
+  },
+  "brex": {
+    "name": "Brex",
+    "glassdoor": 4,
+    "wlbScore": 3.9,
+    "size": "Large (~1,600)",
+    "values": [
+      "ship-fast",
+      "eng-driven",
+      "product-impact",
+      "learning",
+      "transparent",
+      "remote"
+    ],
+    "openRoles": 243,
+    "careersUrl": "https://brex.com/careers",
+    "profileUrl": "https://jobsbyculture.com/companies/brex"
+  },
+  "datadog": {
+    "name": "Datadog",
+    "glassdoor": 4.2,
+    "wlbScore": 3.8,
+    "size": "Large (~6,000)",
+    "values": [
+      "eng-driven",
+      "ship-fast",
+      "learning",
+      "product-impact",
+      "equity"
+    ],
+    "openRoles": 464,
+    "careersUrl": "https://careers.datadoghq.com/",
+    "profileUrl": "https://jobsbyculture.com/companies/datadog"
+  },
+  "cloudflare": {
+    "name": "Cloudflare",
+    "glassdoor": 3.9,
+    "wlbScore": 3.7,
+    "size": "Large (~4,000)",
+    "values": [
+      "eng-driven",
+      "ship-fast",
+      "product-impact",
+      "learning",
+      "transparent"
+    ],
+    "openRoles": 525,
+    "careersUrl": "https://www.cloudflare.com/careers/",
+    "profileUrl": "https://jobsbyculture.com/companies/cloudflare"
+  },
+  "crusoe": {
+    "name": "Crusoe",
+    "glassdoor": 4.3,
+    "wlbScore": 3.5,
+    "size": "Mid (~800)",
+    "values": [
+      "ship-fast",
+      "ethical-ai",
+      "social-impact",
+      "many-hats",
+      "eng-driven",
+      "equity"
+    ],
+    "openRoles": 331,
+    "careersUrl": "https://www.crusoe.ai/careers/",
+    "profileUrl": "https://jobsbyculture.com/companies/crusoe"
+  },
+  "baseten": {
+    "name": "Baseten",
+    "glassdoor": 4.3,
+    "wlbScore": 3.5,
+    "size": "Small (~100)",
+    "values": [
+      "eng-driven",
+      "ship-fast",
+      "many-hats",
+      "product-impact",
+      "flat"
+    ],
+    "openRoles": 48,
+    "careersUrl": "https://www.baseten.co/careers/",
+    "profileUrl": "https://jobsbyculture.com/companies/baseten"
+  },
+  "fireworksai": {
+    "name": "Fireworks AI",
+    "glassdoor": 4.2,
+    "wlbScore": 3.3,
+    "size": "Small (~100)",
+    "values": [
+      "eng-driven",
+      "ship-fast",
+      "many-hats",
+      "deep-work",
+      "learning"
+    ],
+    "openRoles": 30,
+    "careersUrl": "https://fireworks.ai/careers",
+    "profileUrl": "https://jobsbyculture.com/companies/fireworksai"
+  },
+  "synthesia": {
+    "name": "Synthesia",
+    "glassdoor": 4.4,
+    "wlbScore": 4.2,
+    "size": "Mid (~660)",
+    "values": [
+      "ship-fast",
+      "learning",
+      "flat",
+      "product-impact",
+      "eng-driven",
+      "many-hats"
+    ],
+    "openRoles": 71,
+    "careersUrl": "https://www.synthesia.io/careers",
+    "profileUrl": "https://jobsbyculture.com/companies/synthesia"
+  },
+  "samsara": {
+    "name": "Samsara",
+    "glassdoor": 4,
+    "wlbScore": 3.9,
+    "size": "Large (~5,200)",
+    "values": [
+      "product-impact",
+      "learning",
+      "ship-fast",
+      "equity"
+    ],
+    "openRoles": 403,
+    "careersUrl": "https://www.samsara.com/company/careers",
+    "profileUrl": "https://jobsbyculture.com/companies/samsara"
+  },
+  "glean": {
+    "name": "Glean",
+    "glassdoor": 4.2,
+    "wlbScore": 3.8,
+    "size": "Large (~1,475)",
+    "values": [
+      "eng-driven",
+      "learning",
+      "product-impact",
+      "ship-fast",
+      "transparent"
+    ],
+    "openRoles": 196,
+    "careersUrl": "https://www.glean.com/careers",
+    "profileUrl": "https://jobsbyculture.com/companies/glean"
+  },
+  "vanta": {
+    "name": "Vanta",
+    "glassdoor": 3.8,
+    "wlbScore": 3.3,
+    "size": "Large (~1,400)",
+    "values": [
+      "product-impact",
+      "ship-fast",
+      "equity"
+    ],
+    "openRoles": 169,
+    "careersUrl": "https://www.vanta.com/careers",
+    "profileUrl": "https://jobsbyculture.com/companies/vanta"
+  }
+}

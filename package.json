@@ -1,0 +1,25 @@
+{
+  "name": "ai-company-culture-data",
+  "version": "1.0.0",
+  "description": "Culture dataset for 49 AI & tech companies — Glassdoor ratings, work-life balance scores, culture values, and open roles. Updated monthly.",
+  "main": "index.js",
+  "homepage": "https://jobsbyculture.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/saipradeep77/ai-company-culture-data"
+  },
+  "keywords": [
+    "ai-companies",
+    "glassdoor",
+    "work-life-balance",
+    "company-culture",
+    "tech-jobs",
+    "ai-jobs",
+    "openai",
+    "anthropic",
+    "databricks",
+    "startup-culture"
+  ],
+  "author": "JobsByCulture <sai@jobsbyculture.com> (https://jobsbyculture.com)",
+  "license": "MIT"
+}
